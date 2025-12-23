@@ -152,3 +152,56 @@ footer {
     font-size: 13px;
     color: #777;
 }
+/* =========================
+   Print-Friendly Styles
+   ========================= */
+@media print {
+
+    body {
+        background: #ffffff;
+        color: #000000;
+    }
+
+    .navbar,
+    footer {
+        display: none;
+    }
+
+    .hero {
+        padding: 20px 0;
+        border-bottom: 1px solid #ccc;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .hero h2 {
+        font-size: 14px;
+        color: #000;
+    }
+
+    .tagline {
+        font-size: 13px;
+        color: #000;
+    }
+
+    .container {
+        padding: 0;
+        max-width: 100%;
+    }
+
+    section {
+        page-break-inside: avoid;
+    }
+
+    .experience-card {
+        border-left: none;
+        border: 1px solid #ccc;
+    }
+
+    a {
+        color: #000;
+        text-decoration: none;
+    }
+}
